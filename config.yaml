@@ -55,9 +55,10 @@ okcoin:
     key_secret: null
     key_passphrase: null
 okx:
-    key_id: null
-    key_secret: null
-    key_passphrase: null
+    key_id: 08b80964-8242-40b6-b92b-0838eed10a61
+    key_secret: 86DB1D2FCD1331E95D249BE6C5E259E8
+    key_passphrase: Nfx@562131
+
 poloniex:
     key_id: null
     key_secret: null

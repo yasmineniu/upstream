@@ -132,7 +132,12 @@ class FeedHandler:
             a custom exception handler for asyncio
         """
         self.running = True
-        loop = asyncio.get_event_loop()
+        try:
+            loop = asyncio.get_event_loop()
+        except RuntimeError:
+            # Python 3.14+ requires explicit event loop creation
+            loop = asyncio.new_event_loop()
+            asyncio.set_event_loop(loop)
         # Good to enable when debugging or without code change: export PYTHONASYNCIODEBUG=1)
         # loop.set_debug(True)
 
